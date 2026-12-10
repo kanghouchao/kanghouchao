@@ -10,7 +10,6 @@
 
 <p>
   📍 Tokyo, Japan
-
 <p>
   <a href="mailto:hchkang8710@gmail.com"><img src="https://img.shields.io/badge/Gmail-hchkang8710-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://www.linkedin.com/in/kanhouchou"><img src="https://img.shields.io/badge/LinkedIn-Kang_Houchao-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
