@@ -2,14 +2,14 @@
 
 <h1>Kang Houchao / 康 厚超</h1>
 
-<p><strong>Java Backend Engineer / Product Builder</strong></p>
+<p>日本で暮らしている中国人です。映画とロックが好きです。</p>
+
+<p>AI を活用したプログラミングを学びながら、Go、Rust、Kubernetes についても理解を深めています。</p>
 
 <p>
   Java ・ Spring Boot ・ Microservices ・ DevOps
 </p>
 
-<p>
-  📍 Tokyo, Japan
 <p>
   <a href="mailto:hchkang8710@gmail.com"><img src="https://img.shields.io/badge/Gmail-hchkang8710-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://www.linkedin.com/in/kanhouchou"><img src="https://img.shields.io/badge/LinkedIn-Kang_Houchao-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -18,12 +18,6 @@
 </p>
 
 </div>
-
-## Profile
-
-中国の IT 業界で10年以上、Java バックエンドを軸に、設計・開発・テスト・運用まで一貫して担当してきました。SOA やモノリスからマイクロサービスへの移行、CI/CD・コンテナ基盤の構築、約10名規模のチームリードを経験しています。
-
-現在は日本で CMS と AI Agent の開発に携わりながら、ローカルファーストや AI 支援を取り入れた個人プロダクトを開発しています。日本の自社サービス開発チームで、バックエンドと開発基盤の両面から継続的に価値を届けることを目指しています。
 
 ## Core Skills
 
