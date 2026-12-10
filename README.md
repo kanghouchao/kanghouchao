@@ -5,7 +5,7 @@
 <p><strong>Java Backend Engineer / Product Builder</strong></p>
 
 <p>
-  IT業界 10年以上 ・ Spring Boot ・ Microservices ・ DevOps
+  Java ・ Spring Boot ・ Microservices ・ DevOps
 </p>
 
 <p>
