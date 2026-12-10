@@ -9,8 +9,7 @@
 </p>
 
 <p>
-  📍 Tokyo, Japan ・ 日本語 JLPT N1 ・ 2027年4月より正社員として入社可能
-</p>
+  📍 Tokyo, Japan
 
 <p>
   <a href="mailto:hchkang8710@gmail.com"><img src="https://img.shields.io/badge/Gmail-hchkang8710-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
